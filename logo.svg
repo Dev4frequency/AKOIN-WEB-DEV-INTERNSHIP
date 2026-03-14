@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" fill="none">
+  <!-- Icon Only Variant (left) -->
+  <g transform="translate(10, 8)">
+    <!-- Cube back face -->
+    <polygon points="32,4 52,16 52,40 32,52 12,40 12,16" fill="none" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.4"/>
+    <!-- Cube left face -->
+    <polygon points="12,16 32,28 32,52 12,40" fill="#1a1a1a" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.8"/>
+    <!-- Cube right face -->
+    <polygon points="52,16 32,28 32,52 52,40" fill="#0d0d0d" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.9"/>
+    <!-- Cube top face -->
+    <polygon points="32,4 52,16 32,28 12,16" fill="#FF5A1F" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Inner diagonal lines for risk/network feel -->
+    <line x1="32" y1="4" x2="32" y2="28" stroke="#FF5A1F" stroke-width="1" opacity="0.5"/>
+    <line x1="12" y1="16" x2="52" y2="16" stroke="#FF5A1F" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- Divider -->
+  <line x1="80" y1="12" x2="80" y2="68" stroke="#FF5A1F" stroke-width="1" opacity="0.4"/>
+
+  <!-- Icon + Text Variant -->
+  <g transform="translate(92, 8)">
+    <!-- Same cube icon -->
+    <polygon points="32,4 52,16 52,40 32,52 12,40 12,16" fill="none" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.4"/>
+    <polygon points="12,16 32,28 32,52 12,40" fill="#1a1a1a" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.8"/>
+    <polygon points="52,16 32,28 32,52 52,40" fill="#0d0d0d" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round" opacity="0.9"/>
+    <polygon points="32,4 52,16 32,28 12,16" fill="#FF5A1F" stroke="#FF5A1F" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="32" y1="4" x2="32" y2="28" stroke="#FF5A1F" stroke-width="1" opacity="0.5"/>
+    <line x1="12" y1="16" x2="52" y2="16" stroke="#FF5A1F" stroke-width="1" opacity="0.5"/>
+
+    <!-- IDR text -->
+    <text x="62" y="26" font-family="'Courier New', monospace" font-size="20" font-weight="700" letter-spacing="3" fill="#111111">IDR</text>
+    <!-- Full name -->
+    <text x="62" y="42" font-family="'Courier New', monospace" font-size="7.5" font-weight="400" letter-spacing="1.8" fill="#555555">INSTITUTE OF DIGITAL RISK</text>
+  </g>
+</svg>
